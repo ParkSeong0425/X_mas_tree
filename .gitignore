@@ -1,0 +1,10 @@
+# Vivado 관련 불필요한 파일들
+*.log
+*.jou
+*.str
+/xsim/
+/sim/
+/runs/
+/cache/
+*.out
+*.vcd
